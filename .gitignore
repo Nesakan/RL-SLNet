@@ -1,0 +1,38 @@
+# Byte-compiled / Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+.venv/
+env/
+slnet_venv/
+
+# Upstream reference clone & copyrighted PDF (do not redistribute)
+SLNet/
+*.pdf
+
+# Model checkpoints (large binary weights; regenerate via run_benchmark_suite.py)
+checkpoints_hybrid/
+*.pth
+*.pt
+
+# Word working drafts & personal notes
+*.docx
+RESEARCH_OVERVIEW.md
+
+# Intermediate / redundant result files (summary CSVs, LaTeX tables, and PNG figures are tracked)
+results_hybrid/ablations/
+results_hybrid/comparison_*.csv
+results_hybrid/MASTER_BENCHMARK_TABLE.md
+results_hybrid/ABLATION_TABLE.md
+results_hybrid/figures/*.pdf
+
+# IDE / OS artifacts
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,18 @@
+% Auto-generated LaTeX Ablation Study Table
+\begin{table}[t]
+\centering
+\small
+\caption{Ablation Study of RL-SLNet Components on ETTh1 ($h=96, \alpha=0.30$)}
+\label{tab:ablation}
+\begin{tabular}{lccccc}
+\toprule
+Variant & MSE $\downarrow$ & MAE $\downarrow$ & SMAPE (\%) $\downarrow$ & KS $P$-val $\uparrow$ & ECE $\downarrow$ \\
+\midrule
+Base SLNet (No RL) & 0.0207 & 0.0604 & 18.12\% & 0.0160 & 0.8856 \\
+w/o Residual (Calib. Only) & 0.0207 & 0.0604 & 18.13\% & 0.0158 & 0.3855 \\
+w/o Calibration Reward & 0.0188 & 0.0603 & 18.33\% & 0.0000 & 0.8866 \\
+w/o Smoothness Reward & 0.0188 & 0.0607 & 18.41\% & 0.0182 & 0.3838 \\
+\textbf{Full RL-SLNet (Ours)} & \textbf{0.0188} & \textbf{0.0600} & \textbf{18.24\%} & \textbf{0.0129} & \textbf{0.3849} \\
+\bottomrule
+\end{tabular}
+\end{table}
